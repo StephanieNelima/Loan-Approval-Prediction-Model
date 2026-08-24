@@ -1,4 +1,4 @@
-Loan Approval Prediction Model — Documentation
+Loan Approval Prediction Model Documentation
 
 Overview 
 This project builds a binary classifier that predicts whether a loan application will be approved based on applicant and loan attributes. The notebook loads a training dataset, cleans and encodes it, trains a Support Vector Machine (SVM) with a linear kernel, and evaluates its accuracy on both training and test data.
